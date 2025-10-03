@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Science Quiz & Certificate Generator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>STACKO INDUSTRY</h1>
+            <p>Test your knowledge and earn a certificate!</p>
+        </header>
+
+        <div id="quiz-container" class="quiz-container">
+            <div id="question-counter" class="question-counter">
+                Question <span id="current-question">1</span> of <span id="total-questions">10</span>
+            </div>
+            
+            <div id="question-container">
+                <h2 id="question-text"></h2>
+                <div id="options-container" class="options-container"></div>
+            </div>
+
+            <div class="quiz-controls">
+                <button id="prev-btn" class="btn btn-secondary" disabled>Previous</button>
+                <button id="next-btn" class="btn btn-primary">Next</button>
+                <button id="submit-btn" class="btn btn-success" style="display: none;">Submit Quiz</button>
+            </div>
+
+            <div id="progress-bar" class="progress-bar">
+                <div id="progress-fill" class="progress-fill"></div>
+            </div>
+        </div>
+
+        <div id="results-container" class="results-container" style="display: none;">
+            <h2>Quiz Results</h2>
+            <div id="score-display" class="score-display"></div>
+            <div id="performance-message" class="performance-message"></div>
+            <div class="results-actions">
+                <button id="view-answers-btn" class="btn btn-info">View Correct Answers</button>
+                <button id="generate-certificate-btn" class="btn btn-success">Generate Certificate</button>
+                <button id="retake-quiz-btn" class="btn btn-primary">Retake Quiz</button>
+            </div>
+        </div>
+
+        <div id="answers-review" class="answers-review" style="display: none;">
+            <h3>Answer Review</h3>
+            <div id="answers-list"></div>
+            <button id="back-to-results-btn" class="btn btn-secondary">Back to Results</button>
+        </div>
+
+        <div id="certificate-container" class="certificate-container" style="display: none;">
+            <div id="certificate" class="certificate">
+                <div class="certificate-header">
+                    <h1>Certificate of Achievement</h1>
+                    <div class="certificate-border"></div>
+                </div>
+                <div class="certificate-body">
+                    <p class="certificate-text">This is to certify that</p>
+                    <h2 id="certificate-name" class="recipient-name"></h2>
+                    <p class="certificate-text">has successfully completed the</p>
+                    <h3 class="course-title">Computer Science Knowledge Quiz</h3>
+                    <p class="certificate-details">
+                        Score: <span id="certificate-score"></span><br>
+                        Date: <span id="certificate-date"></span>
+                    </p>
+                    <div class="certificate-signature">
+                        <div class="signature-line">
+                            <p>Quiz Master</p>
+                            <div class="signature">Harithira Quiz System</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="certificate-actions">
+                <input type="text" id="name-input" placeholder="Enter your name for the certificate" class="name-input">
+                <button id="update-name-btn" class="btn btn-primary">Update Name</button>
+                <button id="download-certificate-btn" class="btn btn-success">Download Certificate</button>
+                <button id="back-to-results-certificate-btn" class="btn btn-secondary">Back to Results</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="quiz-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

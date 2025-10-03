@@ -1,0 +1,16 @@
+{
+    "recipient_name": "Quiz Participant",
+    "course_title": "Computer Science Knowledge Quiz",
+    "score": "10/10 (100%)",
+    "date": "October 03, 2025",
+    "status": "Successfully Completed",
+    "grade": "A+",
+    "quiz_topics": [
+        "Computer Architecture",
+        "Programming Paradigms",
+        "Algorithms & Data Structures",
+        "Networking Protocols",
+        "Operating Systems",
+        "Database Systems"
+    ]
+}
